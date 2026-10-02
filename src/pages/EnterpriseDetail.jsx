@@ -620,8 +620,8 @@ export default function EnterpriseDetail() {
             </h3>
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: '1.7' }}>
               {isZh
-                ? '通過 160,611 次連續調用之 72 小時抗壓測試，記憶體洩漏量為 0 Bytes，RSS 常駐記憶體零漂移，適合 24/7 生產環境長期運作。'
-                : 'Validated through 72-hour continuous soak tests across 160,611 invocations. Zero memory leaks and zero RSS drift ensure uninterrupted 24/7 production.'}
+                ? '通過連續調用之 72 小時抗壓測試，記憶體洩漏量為 0 Bytes，RSS 常駐記憶體零漂移，適合 24/7 生產環境長期運作。'
+                : 'Validated through 72-hour continuous soak tests. Zero memory leaks and zero RSS drift ensure uninterrupted 24/7 production.'}
             </p>
           </div>
         </div>

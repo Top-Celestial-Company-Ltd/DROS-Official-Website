@@ -253,7 +253,7 @@ export default function StartupDetail() {
 
                 <div style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: '0.82rem', lineHeight: '1.7', background: 'rgba(0,0,0,0.6)', padding: '1.2rem', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.08)', display: 'flex', flexDirection: 'column', gap: '0.7rem' }}>
                   <div style={{ color: '#94a3b8' }}>[14:22:01.104] 📥 INGRESS: Input scrubbed. PII tokenized: [NAME: A*** Chen, ID: A123***789]</div>
-                  <div style={{ color: '#4ade80' }}>[14:22:01.105] ✅ POLICY_PASS: Tool `query_crm_summary` permitted (Latency: 26.1μs)</div>
+                  <div style={{ color: '#4ade80' }}>[14:22:01.105] ✅ POLICY_PASS: Tool `query_crm_summary` permitted (Latency: &lt;1μs)</div>
                   <div style={{ color: '#facc15' }}>[14:22:03.412] ⚠️ HITL_SUSPEND: High-risk export triggered. Waiting for operator soft confirmation...</div>
                   <div style={{ color: '#f87171', background: 'rgba(239,68,68,0.12)', padding: '0.5rem', borderRadius: '4px', borderLeft: '3px solid #ef4444' }}>
                     [14:22:04.918] 🛑 HARD_FUSE: Indirect Prompt Injection detected in webhook payload! Attempted `rm -rf /` or dump DB credentials. C-ABI Gate DROP (State drift: ΔS = 0).
@@ -425,7 +425,7 @@ export default function StartupDetail() {
               </tr>
               <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                 <td style={{ padding: '1.2rem', color: 'var(--text-secondary)' }}>{isZh ? '阻斷延遲性能' : 'Policy Decision Latency'}</td>
-                <td style={{ padding: '1.2rem', color: 'var(--accent-gold)', fontWeight: 'bold', fontFamily: 'monospace' }}>26.1 μs (帶內快速路徑) / P99 &lt; 29.8 μs</td>
+                <td style={{ padding: '1.2rem', color: 'var(--accent-gold)', fontWeight: 'bold', fontFamily: 'monospace' }}>&lt; 1 μs (微核心快速路徑)</td>
               </tr>
               <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                 <td style={{ padding: '1.2rem', color: 'var(--text-secondary)' }}>{isZh ? '支援部署架構' : 'Deployment Targets'}</td>

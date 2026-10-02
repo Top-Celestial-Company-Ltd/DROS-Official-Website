@@ -73,7 +73,7 @@
         "特洛伊木馬出廠兜底，後續企業能力無縫擴展"
       ],
       "details_title": "展開看詳細技術規格",
-      "details_content": "<p><strong>產品定位</strong>：專為手機 OEM (AI 手機) 與無人機製造商提供晶片底層級安全防線。<br/><strong>核心特性：</strong></p><ul style='list-style-type: disc; margin-left: 20px;'><li><strong>微秒級帶內防禦</strong>：高密度位元圖查表，不調用本地大模型，零推論算力開銷。</li><li><strong>零洩漏長時穩定</strong>：24 小時連續壓測 Memory Leak 為 0 Bytes。</li><li><strong>純本地硬阻斷</strong>：阻斷惡意 Prompt Injection、隱私外洩與越權致動器操作。</li></ul>",
+      "details_content": "<p><strong>產品定位</strong>：專為手機 OEM (AI 手機) 與無人機製造商提供晶片底層級安全防線。<br/><strong>核心特性：</strong></p><ul style='list-style-type: disc; margin-left: 20px;'><li><strong>微秒級帶內防禦</strong>：高密度位元圖查表，不調用本地大模型，零推論算力開銷。</li><li><strong>零洩漏長時穩定</strong>：24 小時連續壓測 Memory Leak 為 0 Bytes。</li><li><strong>純本地硬阻斷</strong>：阻斷惡意 Prompt Injection、隱私外洩與支援模擬環境下的越權致動器操作。</li></ul>",
       "btn": "洽詢 OEM 合作 (Contact Sales)"
     },
     "physical_swarm": {
@@ -229,7 +229,7 @@
         "❌<br/><small>無欄位層概念</small>",
         "⚠️ 部分<br/><small>批次聚合，非即時</small>",
         "⚠️ 部分<br/><small>靜態規則，無 AI 語意</small>",
-        "✅<br/><small>帶內 26.1μs 決策</small>"
+        "✅<br/><small>帶內決策 (<1μs)</small>"
       ],
       [
         "AI Agent Tool Call 越權行為治理",
@@ -291,8 +291,8 @@
       "name": "💳 DROS-FinRisk-Privacy Package",
       "price": "$4,990",
       "unit": "/ year / server",
-      "desc": "金融跨機構隱私洗錢聯防套裝包。對接 GDPR 與洗錢防制法。風控 Agent 僅掃描去識別化特徵向量，26.1μs 帶內熔斷人頭洗錢特徵並支援 O(1) Token 秒級凍結。",
-      "details": "<p><strong>🎯 適用法規</strong>：GDPR Article 5(f)、台灣個人資料保護法、AML（洗錢防制法）、FATF Travel Rule、MAS TRM</p><p><strong>🛡️ 核心機制</strong></p><ul style='list-style:disc;margin-left:16px;margin-top:6px'><li><strong>帶內去識別化行為向量轉換</strong>：原始帳務記錄（姓名、身份證、卡號、交易明細）在記憶體中讀取後，僅計算統計行為特徵（交易頻率、金額方差、扇出節點數），個資欄位於 TCP 封包組裝前物理覆寫刪除，風控 AI 零接觸個資。</li><li><strong>26.1μs 帶內洗錢特徵熔斷</strong>：偵測到 Fan-out 分散轉帳特徵（如 3 分鐘內向 20+ 帳戶各轉近似金額），VEP 在 26.1 微秒內觸發 INTERCEPT_AND_SUSPEND，支付掛起等待人工確認。</li><li><strong>O(1) RCU Token 秒級凍結</strong>：風控中心一鍵凍結後，透過 RCU 原子記憶體指針交換完成 Token 廢止，後續所有支付 API 請求立即收到 403，整體延遲 &lt; 1 秒。</li></ul><p style='margin-top:8px'><strong>📦 包含內容</strong>：FinTech 風控 VEP 控制台 UI 模板 + vajra_policy.yaml 隱私向量過濾規則 + 安裝說明 README</p>",
+      "desc": "金融跨機構隱私洗錢聯防套裝包。對接 GDPR 與洗錢防制法。風控 Agent 僅掃描去識別化特徵向量，帶內熔斷人頭洗錢特徵並支援 O(1) Token 秒級凍結。",
+      "details": "<p><strong>🎯 適用法規</strong>：GDPR Article 5(f)、台灣個人資料保護法、AML（洗錢防制法）、FATF Travel Rule、MAS TRM</p><p><strong>🛡️ 核心機制</strong></p><ul style='list-style:disc;margin-left:16px;margin-top:6px'><li><strong>帶內去識別化行為向量轉換</strong>：原始帳務記錄（姓名、身份證、卡號、交易明細）在記憶體中讀取後，僅計算統計行為特徵（交易頻率、金額方差、扇出節點數），個資欄位於 TCP 封包組裝前物理覆寫刪除，風控 AI 零接觸個資。</li><li><strong>帶內洗錢特徵硬熔斷</strong>：偵測到 Fan-out 分散轉帳特徵（如 3 分鐘內向 20+ 帳戶各轉近似金額），VEP 帶內常數時間觸發 INTERCEPT_AND_SUSPEND，支付掛起等待人工確認。</li><li><strong>O(1) RCU Token 秒級凍結</strong>：風控中心一鍵凍結後，透過 RCU 原子記憶體指針交換完成 Token 廢止，後續所有支付 API 請求立即收到 403，整體延遲 &lt; 1 秒。</li></ul><p style='margin-top:8px'><strong>📦 包含內容</strong>：FinTech 風控 VEP 控制台 UI 模板 + vajra_policy.yaml 隱私向量過濾規則 + 安裝說明 README</p>",
       "btn": "🛒 前往 Gumroad 購買 ($4,990/年/台)"
     },
     "health": {
@@ -301,7 +301,7 @@
       "price": "$4,990",
       "unit": "/ year / server",
       "desc": "醫療健康個資與跨院同意書治理套裝包。對接 US HIPAA 與醫療隱私法規。內建病歷 PHI 動態去識別過濾器與患者電子同意書動態 Token 驗證。",
-      "details": "<p><strong>🎯 適用法規</strong>：US HIPAA 45 CFR §164.514（Safe Harbor 去識別化）、EU EHDS（歐盟健康資料空間）、台灣醫療法個資保護條款</p><p><strong>🛡️ 核心機制</strong></p><ul style='list-style:disc;margin-left:16px;margin-top:6px'><li><strong>PHI 動態去識別化過濾器</strong>：依 HIPAA Safe Harbor 18 項識別元素清單，在 EHR / HL7 / FHIR API 回應封裝前，自動遮蔽病患姓名、SSN、地址、電話、出生日期等敏感欄位，僅放行臨床診斷摘要與去識別化檢驗結果。</li><li><strong>患者電子同意書 Token 動態驗證</strong>：每次跨院 AI Agent 查詢前，VEP 自動比對患者簽署之電子同意書 Token 有效性（Scope 與到期時間），未獲授權之查詢在帶內 26.1μs 內被硬性拒絕。</li><li><strong>跨院 Agent 行為邊界強制執行</strong>：AI 診斷 Agent 僅能呼叫 get_diagnosis_summary()，任何嘗試讀取完整病歷或跨院傳輸原始 PHI 的 Tool Call 均被 VEP 物理熔斷。</li></ul><p style='margin-top:8px'><strong>📦 包含內容</strong>：醫療 VEP 控制台 UI 模板 + vajra_policy.yaml PHI 去識別化規則 + 安裝說明 README</p>",
+      "details": "<p><strong>🎯 適用法規</strong>：US HIPAA 45 CFR §164.514（Safe Harbor 去識別化）、EU EHDS（歐盟健康資料空間）、台灣醫療法個資保護條款</p><p><strong>🛡️ 核心機制</strong></p><ul style='list-style:disc;margin-left:16px;margin-top:6px'><li><strong>PHI 動態去識別化過濾器</strong>：依 HIPAA Safe Harbor 18 項識別元素清單，在 EHR / HL7 / FHIR API 回應封裝前，自動遮蔽病患姓名、SSN、地址、電話、出生日期等敏感欄位，僅放行臨床診斷摘要與去識別化檢驗結果。</li><li><strong>患者電子同意書 Token 動態驗證</strong>：每次跨院 AI Agent 查詢前，VEP 自動比對患者簽署之電子同意書 Token 有效性（Scope 與到期時間），未獲授權之查詢在帶內 (<1μs) 被硬性拒絕。</li><li><strong>跨院 Agent 行為邊界強制執行</strong>：AI 診斷 Agent 僅能呼叫 get_diagnosis_summary()，任何嘗試讀取完整病歷或跨院傳輸原始 PHI 的 Tool Call 均被 VEP 物理熔斷。</li></ul><p style='margin-top:8px'><strong>📦 包含內容</strong>：醫療 VEP 控制台 UI 模板 + vajra_policy.yaml PHI 去識別化規則 + 安裝說明 README</p>",
       "btn": "🛒 前往 Gumroad 購買 ($4,990/年/台)"
     }
   }

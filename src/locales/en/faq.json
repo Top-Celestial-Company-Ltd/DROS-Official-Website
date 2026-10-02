@@ -17,7 +17,7 @@
         },
         {
           "q": "What are the UI console differences between Startup, Enterprise, and Sovereign tiers?",
-          "a": "VajraAgent provides tiered UI consoles tailored to organizational scales:\n- **Startup (Single Agent Passport Console)**: Single-machine token issuance and 26.1μs interception logging.\n- **Enterprise (Enterprise Bidirectional Control Console)**: Features DIT token issuance and visual capability toggle checkboxes for bidirectional privacy controls, along with a **$<1\\ \\mu\\text{s}$ RCU 1-click blacklist button**.\n- **Sovereign (Swarm Tactical Command Center)**: Real-time swarm monitoring topology with a **1ms Global Tactical Kill-Switch**."
+          "a": "VajraAgent provides tiered UI consoles tailored to organizational scales:\n- **Startup (Single Agent Passport Console)**: Single-machine token issuance and in-band interception logging.\n- **Enterprise (Enterprise Bidirectional Control Console)**: Features DIT token issuance and visual capability toggle checkboxes for bidirectional privacy controls, along with a **$<1\\ \\mu\\text{s}$ RCU 1-click blacklist button**.\n- **Sovereign (Swarm Tactical Command Center)**: Real-time swarm monitoring topology with a **1ms Global Tactical Kill-Switch**."
         },
         {
           "q": "How does DROS enforce the Six Fundamental Trust Boundaries?",

@@ -17,7 +17,7 @@
         },
         {
           "q": "VajraAgent 主控頁控制台在 Startup, Enterprise 與 Sovereign 有何 UI 介面與功能差異？",
-          "a": "VajraAgent 針對不同規模提供階梯式的 UI 控制台介面：\n- **Startup (單機 Agent 護照控制台)**：專注於單機與個人 Agent 護照發行與 26.1μs 本地熔斷日誌查看。\n- **Enterprise (企業雙向權限總控台)**：具備對內發行 DIT (DROS Identity Token) 身分憑證與對外視覺化 Capability 勾選介面，管理者可一鍵設定對內/對外雙向權限遮蔽，並包含 **$<1\\ \\mu\\text{s}$ RCU 一鍵黑名單按鈕**。\n- **Sovereign (全網 Swarm 戰術指揮中心)**：提供大規模跨國 Swarm 戰術圖譜監控，支援 **1ms 全網緊急熔斷 Kill-Switch** 觸發。"
+          "a": "VajraAgent 針對不同規模提供階梯式的 UI 控制台介面：\n- **Startup (單機 Agent 護照控制台)**：專注於單機與個人 Agent 護照發行與本地帶內熔斷日誌查看。\n- **Enterprise (企業雙向權限總控台)**：具備對內發行 DIT (DROS Identity Token) 身分憑證與對外視覺化 Capability 勾選介面，管理者可一鍵設定對內/對外雙向權限遮蔽，並包含 **$<1\\ \\mu\\text{s}$ RCU 一鍵黑名單按鈕**。\n- **Sovereign (全網 Swarm 戰術指揮中心)**：提供大規模跨國 Swarm 戰術圖譜監控，支援 **1ms 全網緊急熔斷 Kill-Switch** 觸發。"
         },
         {
           "q": "DROS 六大信任邊界 (6-Pillars) 如何落地？",

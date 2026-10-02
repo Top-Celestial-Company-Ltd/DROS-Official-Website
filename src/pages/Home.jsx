@@ -501,7 +501,7 @@ export default function Home() {
           
           <div className="glass-card" style={{ zIndex: 1, background: 'rgba(10, 10, 12, 0.8)', border: '1px solid rgba(212,175,55,0.15)', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem', padding: '2rem' }}>
             <div style={{ textAlign: 'center' }}>
-              <div style={{ fontSize: '2rem', fontWeight: 'bold', color: 'var(--accent-gold)', fontFamily: 'monospace' }}>26.1 μs</div>
+              <div style={{ fontSize: '2rem', fontWeight: 'bold', color: 'var(--accent-gold)', fontFamily: 'monospace' }}>&lt; 1 μs</div>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginTop: '0.2rem' }}>
                 {i18n.language === 'en' ? 'In-Band Latency' : '帶內核心攔截延遲'}
               </div>

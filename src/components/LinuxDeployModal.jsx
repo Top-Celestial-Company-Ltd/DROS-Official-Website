@@ -23,7 +23,7 @@ pip install vajraclaw
 # 2. 初始化本地身分憑證 (W3C did:key)
 vajra init
 
-# 3. 啟動帶內守護常駐程序 (26.1μs 帶內熔斷)
+# 3. 啟動帶內守護常駐程序 (微核心帶內熔斷)
 vajra start --daemon`
   };
 
@@ -242,7 +242,7 @@ vajra start --daemon`
             )}
             {activeTab === 'pip' && (
               <p style={{ margin: 0 }}>
-                💡 <strong>Python / Agent 原生</strong>：直接融入 LangChain、LlamaIndex、CrewAI 與自建 Agent 循環，提供 26.1μs 帶內硬熔斷裝飾器 <code>@vajra_guard</code>。
+                💡 <strong>Python / Agent 原生</strong>：直接融入 LangChain、LlamaIndex、CrewAI 與自建 Agent 循環，提供微核心帶內硬熔斷裝飾器 <code>@vajra_guard</code>。
               </p>
             )}
           </div>

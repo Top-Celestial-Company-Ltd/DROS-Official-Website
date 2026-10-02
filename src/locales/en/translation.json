@@ -567,15 +567,15 @@
       "title_highlight": "DROS-VEP Lite Evaluation Environment",
       "subtitle": "Reject marketing claims. DROS provides an open evaluation and falsification testbed covering 8 threat scenarios, B2B supply-chain attacks, and continuous soak benchmarking:",
       "github_repo": "https://github.com/Top-Celestial-Company-Ltd/dros-vep-lite",
-      "soak_title": "Official 24-Hour Continuous Adversarial Soak Benchmark (Empirical Evidence)",
-      "soak_stat1": "160,611",
-      "soak_lbl1": "24hr Total Benchmark Workload Requests",
-      "soak_stat2": "137,751 Blocked",
-      "soak_lbl2": "Adversarial Attacks Intercepted in the documented harness",
-      "soak_stat3": "26.21 μs",
-      "soak_lbl3": "P50 Median Lookup Latency (σ = ±0.34μs)",
-      "soak_stat4": "0 Bytes",
-      "soak_lbl4": "Continuous 24-Hour Memory Leak (Zero Leak)"
+      "soak_title": "DROS-VEP Evaluation Framework",
+      "soak_stat1": "—",
+      "soak_lbl1": "Test Harness Metric",
+      "soak_stat2": "—",
+      "soak_lbl2": "Evaluation Scenario Interception",
+      "soak_stat3": "—",
+      "soak_lbl3": "Execution Latency Boundary",
+      "soak_stat4": "—",
+      "soak_lbl4": "Memory Stability Metric"
     }
   }
 }

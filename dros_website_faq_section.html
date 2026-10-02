@@ -148,7 +148,7 @@
             <p><strong>完全不會！這正是 DROS 解決 Agentic Web 信任衝突的核心範式。</strong></p>
             <p>外部 Agent 攜帶 RFC-010 護照 (<code>libdros-id</code>) 來訪時，僅提供其身分歸因 (Principal) 與發行簽章。<strong>企業在地的 GuardVM 網關保有 100% 的確定性執行裁量權</strong>：</p>
             <div class="highlight-box">
-                企業在 <strong>VajraAgent 主控頁</strong> 上，可以直接為該外部護照設定在地 Capability Bitmaps (位元圖矩陣)。即使外部護照聲稱自己具備超級管理員權限，DROS 在 C-ABI 帶內層級 (26.1μs) 依然僅允許其調用企業開通的特定 API。任何越權呼叫直接物理熔斷並返回 HTTP 403。
+                企業在 <strong>VajraAgent 主控頁</strong> 上，可以直接為該外部護照設定在地 Capability Bitmaps (位元圖矩陣)。即使外部護照聲稱自己具備超級管理員權限，DROS 在 C-ABI 帶內層級依然僅允許其調用企業開通的特定 API。任何越權呼叫直接物理熔斷並返回 HTTP 403。
             </div>
         </div>
     </div>
@@ -178,7 +178,7 @@
             <span class="badge badge-green">物理層 C-ABI 帶內硬熔斷 vs. 網路層軟邊界</span>
             <p>傳統 API Gateway 運作在 Out-of-band HTTP 網路層 (延遲高達 4ms~50ms)，無法防禦二進位 FFI 越權，且 IAM 僅能提供粗粒度的使用者級 Scope。DROS-6P 則在物理層 C-ABI / eBPF 直接運作：</p>
             <ul>
-                <li><strong>超低延遲</strong>：平均決策延遲僅 <strong>26.1 μs</strong> (p99 = 29.8 μs)，效能提升數千倍。</li>
+                <li><strong>超低延遲</strong>：微核心原語具備常數時間攔截 (<strong>&lt; 1 μs</strong>)，效能提升數千倍。</li>
                 <li><strong>密碼學證明</strong>：內建 SHA-256 Merkle 雜湊稽核鏈與 Ed25519 簽章，產出不可否認性的法務級憑證。</li>
             </ul>
         </div>
