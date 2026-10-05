@@ -26,6 +26,10 @@ export default function Footer() {
                 <a href={`https://github.com/${githubUser}/DROS-Official-Website`} target="_blank" rel="noreferrer" style={{ color: 'var(--text-secondary)', textDecoration: 'none', transition: 'color 0.2s' }}>{t('footer.github')}</a>
               </li>
               <li>
+                <a href={`https://github.com/${githubUser}/DROS-VEP-lite/blob/main/EVIDENCE_INDEX.md`} target="_blank" rel="noreferrer" style={{ color: 'var(--text-secondary)', textDecoration: 'none', transition: 'color 0.2s' }}>VEP Evidence Index</a>
+              </li>
+
+              <li>
                 <Link to="/docs" style={{ color: 'var(--text-secondary)', textDecoration: 'none', transition: 'color 0.2s' }}>{t('footer.docs')}</Link>
               </li>
               <li>

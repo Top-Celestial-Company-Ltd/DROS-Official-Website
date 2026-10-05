@@ -67,13 +67,14 @@
       "desc": "Engineered for smartphones and airborne edge devices. Pure local C-ABI binary microkernel providing microsecond-level boundary containment.",
       "features": [
         "Native Android (.aar), iOS (.xcframework) & Linux ARM64 support",
-        "Deterministic C-ABI microkernel (<25μs lookup latency)",
+        "Deterministic C-ABI microkernel (<25μs lookup latency*)",
         "Off-grid autonomy (Mode C Zero-Cloud dependency)",
         "Resource-footprint measurements are scoped to their declared target and workload; see the applicable benchmark report.",
-        "Factory-installed trojan substrate with seamless enterprise upgrade path"
+        "Factory-installed trojan substrate with seamless enterprise upgrade path",
+        "*Historical benchmark result; workload/configuration-specific and not independently revalidated in the current evidence set (see Whitepaper §7.5)."
       ],
       "details_title": "View Technical Specs",
-      "details_content": "<p><strong>Target Audience</strong>: Smartphone OEMs and drone hardware vendors requiring silicon-level boundary enforcement.<br/><strong>Key Capabilities:</strong></p><ul style='list-style-type: disc; margin-left: 20px;'><li><strong>Sub-microsecond In-Band Defense</strong>: High-density bitmap evaluation without local model inference overhead.</li><li><strong>Zero-Leak Long-Term Stability</strong>: Continuous 24-hour soak tests documented 0 Bytes memory leak.</li><li><strong>Air-gapped Enforcement</strong>: Blocks prompt injection, credential theft, and unauthorized actuator disarms in supported simulation environments.</li></ul>",
+      "details_content": "<p><strong>Target Audience</strong>: Smartphone OEMs and drone hardware vendors requiring silicon-level boundary enforcement.<br/><strong>Key Capabilities:</strong></p><ul style='list-style-type: disc; margin-left: 20px;'><li><strong>Sub-microsecond In-Band Defense</strong>: High-density bitmap evaluation without local model inference overhead.*</li><li><strong>Zero-Leak Long-Term Stability</strong>: Continuous 24-hour soak tests documented 0 Bytes memory leak.</li><li><strong>Air-gapped Enforcement</strong>: Blocks prompt injection, credential theft, and unauthorized actuator disarms in supported simulation environments.</li></ul><p style='font-size:0.85rem;color:#94a3b8;margin-top:0.8rem'>*Historical benchmark result; not independently revalidated in the current evidence set. Reference-latency figures are workload/configuration-specific and are not presented as a universal guarantee.</p>",
       "btn": "Contact Sales (OEM Licensing)"
     },
     "physical_swarm": {
@@ -85,13 +86,13 @@
       "desc": "High-assurance kinetic runtime governance for autonomous swarms and embodied AI. Central GCS command center + airborne in-band containment.",
       "features": [
         "1 Device = 1 Hardware UUID immutable silicon identity",
-        "Deterministic mid-air disarm physical containment (Crash drift ΔS ≡ 0)",
-        "100-node multi-hop swarm mesh anti-cascade (Delegation depth H ≤ 2)",
-        "Absolute 3D geofencing & NFZ lockout (0.0m spatial breach)",
-        "Full alignment with EU AI Act Art. 14, EASA SORA & RTCA DO-178C"
+        "Mid-air disarm containment scoped to the documented execution boundary (VEP S2-D: CLOSED — NOT_PROVEN pending C3 COMMAND_ACK closure)",
+        "Swarm delegation attenuation design (H ≤ 2) validated in synthetic fixtures; fleet-scale deployment NOT_TESTED",
+        "3D geofence / NFZ enforcement targeting near-zero breach within the documented boundary; hardware validation NOT_TESTED",
+        "Mapped to EU AI Act Art. 14 / EASA SORA / DO-178C frameworks; not a certification"
       ],
       "details_title": "View Technical Specs",
-      "details_content": "<p><strong>Target Audience</strong>: Autonomous drone swarms (UAVs), mobile logistics fleets (AMRs/AGVs), and embodied humanoid robots.<br/><strong>Core Architecture:</strong></p><ul style='list-style-type: disc; margin-left: 20px;'><li><strong>Central GCS Command Center</strong>: Real-time visual mesh dashboard, dynamic OTA policy broadcast, and cryptographic Merkle Flight Black Box.</li><li><strong>5 Kinetic Defensive Invariants</strong>: Mid-air disarm prevention, swarm cascade isolation, geofence lockout, kinetic envelope clamping, and sensor spoofing fallback.</li><li><strong>Avionics-Grade Simplex Architecture</strong>: is designed so that cognitive planner compromise does not propagate into kinetic loss of control within the documented boundary.</li></ul>",
+      "details_content": "<p><strong>Target Audience</strong>: Autonomous drone swarms (UAVs), mobile logistics fleets (AMRs/AGVs), and embodied humanoid robots.<br/><strong>Core Architecture:</strong></p><ul style='list-style-type: disc; margin-left: 20px;'><li><strong>Central GCS Command Center</strong>: Real-time visual mesh dashboard, dynamic OTA policy broadcast, and cryptographic Merkle Flight Black Box.</li><li><strong>5 Kinetic Defensive Invariants</strong>: Mid-air disarm prevention, swarm cascade isolation, geofence lockout, kinetic envelope clamping, and sensor spoofing fallback.</li><li><strong>Avionics-Grade Simplex Architecture</strong>: is designed so that cognitive planner compromise does not propagate into kinetic loss of control within the documented boundary.</li></ul><p style='font-size:0.85rem;color:#94a3b8;margin-top:0.8rem'><strong>Evidence status:</strong> Deterministic single-path PEP governance, execution-topology reconciliation (S2-C), and mock-server governance transfer (S2-E) are demonstrated in the VEP M1.1 evidence set. Whole-vehicle governance, on-hardware validation, and end-to-end COMMAND_ACK closure remain NOT_PROVEN. See Whitepaper §7.5.</p>",
       "btn": "Contact Sales (Swarm Suite)"
     }
   },

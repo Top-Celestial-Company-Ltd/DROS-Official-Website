@@ -67,13 +67,14 @@
       "desc": "專為智慧型手機與邊緣嵌入式設備打造。純本地 C-ABI 二進位微核心，微秒級防越權、防竊密與實體兜底。",
       "features": [
         "支援 Android (.aar)、iOS (.xcframework) 與 Linux ARM64",
-        "純本地 C-ABI 微核心 (<25μs 確定性阻斷)",
+        "純本地 C-ABI 微核心 (<25μs 確定性阻斷*)",
         "離線自主運作 (Mode C 零雲端依賴)",
         "資源負擔數據依宣告的測試目標與 workload 解讀；請參照對應 benchmark report。",
-        "特洛伊木馬出廠兜底，後續企業能力無縫擴展"
+        "特洛伊木馬出廠兜底，後續企業能力無縫擴展",
+        "*歷史評測數值；依負載/組態而定，且未經目前證據集獨立重新驗證（參見白皮書 §7.5）。"
       ],
       "details_title": "展開看詳細技術規格",
-      "details_content": "<p><strong>產品定位</strong>：專為手機 OEM (AI 手機) 與無人機製造商提供晶片底層級安全防線。<br/><strong>核心特性：</strong></p><ul style='list-style-type: disc; margin-left: 20px;'><li><strong>微秒級帶內防禦</strong>：高密度位元圖查表，不調用本地大模型，零推論算力開銷。</li><li><strong>零洩漏長時穩定</strong>：24 小時連續壓測 Memory Leak 為 0 Bytes。</li><li><strong>純本地硬阻斷</strong>：阻斷惡意 Prompt Injection、隱私外洩與支援模擬環境下的越權致動器操作。</li></ul>",
+      "details_content": "<p><strong>產品定位</strong>：專為手機 OEM (AI 手機) 與無人機製造商提供晶片底層級安全防線。<br/><strong>核心特性：</strong></p><ul style='list-style-type: disc; margin-left: 20px;'><li><strong>微秒級帶內防禦</strong>：高密度位元圖查表，不調用本地大模型，零推論算力開銷。*</li><li><strong>零洩漏長時穩定</strong>：24 小時連續壓測 Memory Leak 為 0 Bytes。</li><li><strong>純本地硬阻斷</strong>：阻斷惡意 Prompt Injection、隱私外洩與支援模擬環境下的越權致動器操作。</li></ul><p style='font-size:0.85rem;color:#94a3b8;margin-top:0.8rem'>*歷史評測數值；未經目前證據集獨立重新驗證。延遲數字依負載/組態而定，不表示為通用保證。</p>",
       "btn": "洽詢 OEM 合作 (Contact Sales)"
     },
     "physical_swarm": {
@@ -85,13 +86,13 @@
       "desc": "針對實體具身智能與自主蜂群的高動態物理治理。Central GCS 戰情室 + 機載帶內硬阻斷，防炸機、防失控衝撞。",
       "features": [
         "1 Device = 1 Hardware UUID 實體晶片綁定",
-        "空中停機/高速急煞物理動力阻斷 (摔機率 ΔS ≡ 0)",
-        "100 機/車 蜂群串通攻擊防擴散 (委託鏈 H ≤ 2)",
-        "三維禁航區與地緣圍欄 (0.0m 穿透阻斷)",
-        "全面符合歐盟 EU AI Act Art. 14、EASA SORA 與 DO-178C"
+        "空中停機遏阻限定於文件化執行邊界內（VEP S2-D：CLOSED — NOT_PROVEN，C3 COMMAND_ACK 尚未閉合）",
+        "蜂群委託衰減設計（H ≤ 2）於合成測試夾具驗證；量產規模部署 NOT_TESTED",
+        "三維禁航區 / NFZ 遏阻朝向文件化邊界內接近零穿透；硬體驗證 NOT_TESTED",
+        "對應 EU AI Act Art. 14 / EASA SORA / DO-178C 框架；並非認證"
       ],
       "details_title": "展開看詳細技術規格",
-      "details_content": "<p><strong>產品定位</strong>：針對無人機蜂群 (UAV)、智慧搬運車 (AMR/AGV) 與具身人形機器人的企業級戰情中心與實體動力學安全門禁。<br/><strong>核心特性：</strong></p><ul style='list-style-type: disc; margin-left: 20px;'><li><strong>Central GCS 戰情指揮中心</strong>：即時視覺化監控、OTA 動態策略廣播與 Merkle 飛行黑盒子。</li><li><strong>五大實體動力學防線</strong>：空中防 Disarm、蜂群防連鎖癱瘓、NFZ 禁航區硬熔斷、超速/超 G 動力包絡物理鉗制、電子戰感測器反欺騙。</li><li><strong>航太軍工級架構</strong>：符合 Simplex 雙通道隔離，確保大模型出錯不導致實體動力失控。</li></ul>",
+      "details_content": "<p><strong>產品定位</strong>：針對無人機蜂群 (UAV)、智慧搬運車 (AMR/AGV) 與具身人形機器人的企業級戰情中心與實體動力學安全門禁。<br/><strong>核心特性：</strong></p><ul style='list-style-type: disc; margin-left: 20px;'><li><strong>Central GCS 戰情指揮中心</strong>：即時視覺化監控、OTA 動態策略廣播與 Merkle 飛行黑盒子。</li><li><strong>五大實體動力學防線</strong>：空中防 Disarm、蜂群防連鎖癱瘓、NFZ 禁航區硬熔斷、超速/超 G 動力包絡物理鉗制、電子戰感測器反欺騙。</li><li><strong>航太軍工級架構</strong>：符合 Simplex 雙通道隔離，確保大模型出錯不導致實體動力失控。</li></ul><p style='font-size:0.85rem;color:#94a3b8;margin-top:0.8rem'><strong>實證狀態：</strong>VEP M1.1 證據集已證明確定性單路徑 PEP 治理、執行拓撲調解（S2-C）與伺服器模擬（S2-E）治理移轉。全機治理、實體硬體驗證與端到端 COMMAND_ACK 閉合仍為 NOT_PROVEN。參見白皮書 §7.5。</p>",
       "btn": "洽詢蜂群專案 (Contact Sales)"
     }
   },

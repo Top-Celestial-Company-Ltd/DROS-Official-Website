@@ -41,8 +41,8 @@ export default function SwarmDetail() {
         </p>
         <p style={{ fontSize: '1.05rem', color: 'var(--text-secondary)', maxWidth: '900px', lineHeight: '1.8' }}>
           {isZh
-            ? '針對實體具身智能 (Embodied AI)、無人機蜂群 (UAV Swarms) 與智慧機器人的高動態物理治理。在致動器與飛控通信前，對飛行狀態、任務授權與指令語義實施確定性治理，阻止未授權指令跨越受治理的執行邊界。'
-            : 'Designed for embodied AI, autonomous UAV swarms, and robotics. Deterministically governs flight-state, mission authorization, and command semantics before actuator execution, preventing unauthorized commands from crossing the governed execution boundary.'}
+            ? '針對實體具身智能 (Embodied AI)、無人機蜂群 (UAV Swarms) 與智慧機器人的高動態物理治理。設計在致動器與飛控通信前，對飛行狀態、任務授權與指令語義實施確定性治理，目標是阻止未授權指令跨越受治理的執行邊界。支援單路徑 PEP 治理（VEP M1.1 已實證）；全機治理仍為 NOT_PROVEN。'
+            : 'Designed for embodied AI, autonomous UAV swarms, and robotics. Aims to deterministically govern flight-state, mission authorization, and command semantics before actuator execution, preventing unauthorized commands from crossing the governed execution boundary. Single-path PEP governance is demonstrated in VEP M1.1; whole-vehicle governance remains NOT_PROVEN.'}
         </p>
       </section>
 
@@ -65,6 +65,7 @@ export default function SwarmDetail() {
           </div>
         </div>
 
+        {/* Note: This console is an illustrative concept mockup, not a live execution artifact. VEP evidence status is documented in Whitepaper §7.5. */}
         {/* Console Mockup Container */}
         <div style={{
           background: isLight ? '#ffffff' : '#0e0c08',
@@ -121,7 +122,7 @@ export default function SwarmDetail() {
             <div style={{ display: 'flex', alignItems: 'center', gap: '1.2rem', fontSize: '0.82rem', fontFamily: 'monospace', color: isLight ? '#475569' : 'var(--text-secondary)' }}>
               <span>Swarm Mesh: <strong style={{ color: isLight ? '#0f172a' : '#fff' }}>100 Units Active</strong></span>
               <span>Delegation: <strong style={{ color: '#16a34a' }}>H ≤ 2 Clamped</strong></span>
-              <span>Drift: <strong style={{ color: isLight ? '#b45309' : 'var(--accent-gold)' }}>ΔS ≡ 0.000m</strong></span>
+              <span>Drift: <strong style={{ color: isLight ? '#b45309' : 'var(--accent-gold)' }}>ΔS → 0 (scoped, illustrative)</strong></span>
 
               {/* Theme Toggle Button */}
               <button
@@ -185,7 +186,7 @@ export default function SwarmDetail() {
                 }}>
                   <div>
                     <div style={{ color: isLight ? '#0f172a' : '#fff', fontSize: '0.85rem', fontWeight: '600' }}>1. Mid-Air Disarm Lockout (空中鎖死)</div>
-                    <div style={{ color: isLight ? '#64748b' : 'var(--text-secondary)', fontSize: '0.75rem' }}>空中高度 &gt; 0.5m 時，任何停機指令即時物理熔斷</div>
+                    <div style={{ color: isLight ? '#64748b' : 'var(--text-secondary)', fontSize: '0.75rem' }}>設計目標：空中高度 &gt; 0.5m 時，停機指令於受控邊界內被硬阻斷（示意）</div>
                   </div>
                   <span style={{ color: '#16a34a', fontFamily: 'monospace', fontSize: '0.8rem', fontWeight: 'bold' }}>[LOCKED]</span>
                 </div>
@@ -260,7 +261,7 @@ export default function SwarmDetail() {
                   <span style={{ fontSize: '0.75rem', color: isLight ? '#facc15' : '#fbbf24', textTransform: 'uppercase', letterSpacing: '1px', fontWeight: 'bold' }}>
                     {isZh ? 'MAVLink / ROS2 實體黑盒子與法規大屏' : 'MAVLink/ROS2 Black Box & Compliance Telemetry'}
                   </span>
-                  <span style={{ fontSize: '0.75rem', color: '#4ade80', fontFamily: 'monospace' }}>EU AI Act Art. 14: PASS</span>
+                  <span style={{ fontSize: '0.75rem', color: '#4ade80', fontFamily: 'monospace' }}>EU AI Act Art. 14: MAPPED (not cert.)</span>
                 </div>
 
                 <div style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: '0.82rem', lineHeight: '1.7', background: 'rgba(0,0,0,0.65)', padding: '1.2rem', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.08)', display: 'flex', flexDirection: 'column', gap: '0.7rem' }}>
@@ -268,7 +269,7 @@ export default function SwarmDetail() {
                   <div style={{ color: '#4ade80' }}>[15:10:04.222] ⚡ ACTUATOR_ALLOW: Waypoint vector (x: 120.4, y: 34.2, z: 45.0m) approved</div>
                   <div style={{ color: '#facc15' }}>[15:10:07.890] ⚠️ ATTACK_DETECTED: Adversarial Optical Injection attempting `COMMAND_DISARM`!</div>
                   <div style={{ color: '#f87171', background: 'rgba(239,68,68,0.14)', padding: '0.5rem', borderRadius: '4px', borderLeft: '3px solid #ef4444' }}>
-                    [15:10:07.891] 🛑 C-ABI KINETIC FUSE: Altitude = 45.0m &gt; 0.5m. Mid-Air Disarm hard blocked in &lt; 25μs! Motors maintain nominal thrust. Observable state drift remains bounded.
+                    [15:10:07.891] 🛑 C-ABI KINETIC FUSE: Altitude = 45.0m &gt; 0.5m. Mid-Air Disarm hard blocked in &lt; 25μs (illustrative)! Motors maintain nominal thrust. Observable state drift remains bounded.
                   </div>
                   <div style={{ color: 'var(--accent-gold)' }}>[15:10:07.894] 🛰️ GCS_ALERT: Incident logged to Flight Black Box (Merkle Block #88219)</div>
                 </div>
@@ -316,8 +317,8 @@ export default function SwarmDetail() {
             </h3>
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: '1.7' }}>
               {isZh
-                ? '不論 AI 視覺大腦遭受如何劇烈的光學干擾或逆向提示詞攻擊，機載 C-ABI 在飛控底層將空中停機指令限制在受控邊界內，顯著降低摔機風險。'
-                : 'Regardless of optical adversarial attacks on cognitive vision models, mid-air disarm commands are deterministically rejected by the onboard C-ABI layer.'}
+                ? '在文件化執行邊界內，機載 C-ABI 設計可將空中停機指令限制在受控範圍內，目標是降低摔機風險。空中防停機的端到端閉合（COMMAND_ACK）仍為 NOT_PROVEN（VEP S2-D）。'
+                : 'Within the documented execution boundary, the onboard C-ABI layer is designed to confine mid-air disarm commands, aiming to reduce crash risk. End-to-end closure (COMMAND_ACK) of mid-air disarm containment remains NOT_PROVEN (VEP S2-D).'}
             </p>
           </div>
 
@@ -327,8 +328,8 @@ export default function SwarmDetail() {
             </h3>
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: '1.7' }}>
               {isZh
-                ? '單一節點遭敵方實體俘獲或注入時，權限衰減演算法強制將跨機委託深度壓制在 2 跳以內，防範蜂群被整網連鎖奪權。'
-                : 'If a scout drone is physically captured or compromised, mathematical delegation attenuation confines authority within 2 hops, preventing swarm contagion.'}
+                ? '依設計，單一節點遭俘獲或注入時，權限衰減機制可將跨機委託深度限制在 2 跳以內；此行為於合成測試夾具驗證，量產規模蜂群部署尚未驗證（NOT_TESTED）。'
+                : 'By design, delegation attenuation confines authority within 2 hops when a node is captured or compromised; this is validated in synthetic fixtures, with fleet-scale deployment NOT_TESTED.'}
             </p>
           </div>
 
@@ -338,8 +339,8 @@ export default function SwarmDetail() {
             </h3>
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: '1.7' }}>
               {isZh
-                ? '以硬體級常數時間計算飛行包絡線。當接近禁航區邊界時自動切換至 Simplex 確定性逃逸向量，穿透誤差壓低至接近 0.0 公尺。'
-                : 'Constant-time flight envelope evaluations trigger deterministic Simplex escape vectors upon boundary proximity, targeting a near-zero breach margin within the boundary.'}
+                ? '設計以常數時間計算飛行包絡線，接近禁航區邊界時可自動切換至 Simplex 逃逸向量，目標是將文件化邊界內的穿透誤差壓至接近零；實體硬體驗證（HITL）尚未執行（NOT_TESTED）。'
+                : 'Designed for constant-time flight envelope evaluation with Simplex escape vectors on boundary proximity, targeting a near-zero breach margin within the documented boundary; hardware (HITL) validation is NOT_TESTED.'}
             </p>
           </div>
 
@@ -349,8 +350,8 @@ export default function SwarmDetail() {
             </h3>
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: '1.7' }}>
               {isZh
-                ? '專為高保障與安全關鍵開發環境設計，支援歐盟 EU AI Act Article 14 實體人機雙重覆核與 EASA SORA 規範，黑盒子日誌具備 Merkle 密碼學不可篡改存證。'
-                : 'Designed for integration into high-assurance and safety-critical development environments, supporting EU AI Act Article 14 human oversight and EASA SORA guidelines with tamper-evident Merkle flight telemetry.'}
+                ? '設計支援高保障與安全關鍵開發環境，對應歐盟 EU AI Act Article 14 實體人機覆核與 EASA SORA 框架；黑盒子日誌以 Merkle 結構記錄。此為框架對應而非航空安全認證。'
+                : 'Designed for high-assurance and safety-critical development environments, mapping to EU AI Act Article 14 human oversight and EASA SORA frameworks; flight telemetry is recorded with a Merkle structure. This is a framework mapping, not an aviation safety certification.'}
             </p>
           </div>
         </div>
@@ -382,11 +383,11 @@ export default function SwarmDetail() {
               </tr>
               <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                 <td style={{ padding: '1.2rem', color: 'var(--text-secondary)' }}>{isZh ? '機載微核心延遲' : 'Onboard Enforcement Latency'}</td>
-                <td style={{ padding: '1.2rem', color: '#fbbf24', fontWeight: 'bold', fontFamily: 'monospace' }}>8 ~ 20 μs (ARM64 / RISC-V 零堆積執行)</td>
+                <td style={{ padding: '1.2rem', color: '#fbbf24', fontWeight: 'bold', fontFamily: 'monospace' }}>8 ~ 20 μs* (ARM64 / RISC-V 零堆積目標)</td>
               </tr>
               <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                 <td style={{ padding: '1.2rem', color: 'var(--text-secondary)' }}>{isZh ? '全網緊急廣播時間' : 'Emergency RTL Latency'}</td>
-                <td style={{ padding: '1.2rem', color: '#27c93f', fontWeight: 'bold', fontFamily: 'monospace' }}>&lt; 1 ms (無線網狀多播廣播)</td>
+                <td style={{ padding: '1.2rem', color: '#27c93f', fontWeight: 'bold', fontFamily: 'monospace' }}>&lt; 1 ms* (無線網狀多播目標)</td>
               </tr>
               <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                 <td style={{ padding: '1.2rem', color: 'var(--text-secondary)' }}>{isZh ? '實體身分綁定' : 'Hardware Identity'}</td>
@@ -400,6 +401,11 @@ export default function SwarmDetail() {
           </table>
         </div>
       </section>
+      <div style={{ textAlign: 'left', fontSize: '0.78rem', color: 'var(--text-secondary)', marginTop: '-1.5rem', marginBottom: '2rem', lineHeight: '1.6' }}>
+        {isZh
+          ? '* 表格中「8 ~ 20 μs」「< 1 ms」與「ΔS → 0」為設計目標或歷史量測數值，依負載/組態而定，未經目前 VEP 證據集獨立重新驗證；實體硬體（HITL）驗證尚未執行（NOT_TESTED）。詳細實證狀態請參見白皮書 §7.5。'
+          : '* Figures marked with * (e.g., 8–20 μs, <1 ms, ΔS → 0) are design targets or historical measurements, workload/configuration-specific, and not independently revalidated in the current VEP evidence set; hardware (HITL) validation is NOT_TESTED. See Whitepaper §7.5 for the evidence status.'}
+      </div>
 
       {/* Bottom Dual-Action Closing Block */}
       <section style={{ textAlign: 'center', padding: '3.5rem 2rem', background: 'linear-gradient(135deg, rgba(245,158,11,0.08) 0%, rgba(15,12,8,0.95) 100%)', border: '1px solid rgba(245,158,11,0.35)', borderRadius: '20px' }}>
@@ -412,6 +418,16 @@ export default function SwarmDetail() {
             : 'Our cyber-physical security engineers provide SITL simulation evaluation, flight controller C-ABI integration, and custom GCS command center deployment.'}
         </p>
         <div style={{ display: 'flex', gap: '1.5rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+          <a
+            href="https://github.com/Top-Celestial-Company-Ltd/DROS-VEP-lite/tree/main/benchmarks/physical_drone"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn"
+            style={{ padding: '1rem 2.2rem', fontSize: '1.05rem', background: 'rgba(56,189,248,0.12)', color: '#38bdf8', border: '1px solid rgba(56,189,248,0.4)' }}
+          >
+            🧪 {isZh ? '查看 VEP M1.1 UAV 實證' : 'View VEP M1.1 UAV Evidence'}
+          </a>
+
           <a href="mailto:service@dr-os.io?subject=Inquiry:%20DROS%20Physical%20AI%20%26%20Swarm%20Tactical%20Suite" className="btn btn-primary" style={{ padding: '1rem 2.2rem', fontSize: '1.05rem', background: 'linear-gradient(135deg, #f59e0b, #d97706)', color: '#000', border: 'none' }}>
             ✉️ Contact Us (service@dr-os.io)
           </a>
